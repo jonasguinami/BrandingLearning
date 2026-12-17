@@ -1,0 +1,2076 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090B">
+  <meta name="color-scheme" content="dark light">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Landing Branding Academia de Conteúdo. Treinamento interativo sobre design, algoritmos, análise e performance digital.">
+
+  <title>Academia de Conteúdo | Landing Branding</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body class="is-locked">
+
+  <!-- BACKGROUND AMBIENTE -->
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <!-- BIBLIOTECA DE ICONES SVG INLINE -->
+  <svg
+    class="svg-library"
+    xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
+    focusable="false"
+  >
+    <symbol id="i-brand" viewBox="0 0 40 40">
+      <path d="M20 3 37 20 20 37 3 20Z" fill="none" stroke="currentColor" stroke-width="2.4"/>
+      <path d="M20 10 30 20 20 30 10 20Z" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="m20 15 5 5-5 5-5-5Z" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="i-home" viewBox="0 0 24 24">
+      <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="i-compare" viewBox="0 0 24 24">
+      <path d="M12 3v18M4 5h5v14H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm11 0h5a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-5V5Z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    </symbol>
+
+    <symbol id="i-radar" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 12 18 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="12" cy="12" r="1.7" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="i-target" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <circle cx="12" cy="12" r="1.6" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="i-cap" viewBox="0 0 24 24">
+      <path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6c3 3 9 3 12 0v-6M22 9v8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="i-cards" viewBox="0 0 24 24">
+      <rect x="4" y="3" width="13" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M9 22h9a2 2 0 0 0 2-2V8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="i-chart" viewBox="0 0 24 24">
+      <path d="M3 20V4m0 16h18M7 16l4-5 3 2 6-8M16 5h4v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="i-moon" viewBox="0 0 24 24">
+      <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="i-sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="i-logout" viewBox="0 0 24 24">
+      <path d="M9 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4M16 17l5-5-5-5m5 5H9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="i-eye" viewBox="0 0 24 24">
+      <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    </symbol>
+
+    <symbol id="i-eye-off" viewBox="0 0 24 24">
+      <path d="m3 3 18 18M10.5 5.2A11 11 0 0 1 12 5c6.5 0 10 7 10 7a15 15 0 0 1-3.1 3.8M6.1 6.1C3.4 8 2 12 2 12s3.5 7 10 7c1.8 0 3.3-.5 4.6-1.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="m4 12 5 5L20 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="i-x" viewBox="0 0 24 24">
+      <path d="M5 5 19 19M19 5 5 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="i-left" viewBox="0 0 24 24">
+      <path d="M20 12H4m7 7-7-7 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="i-copy" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    </symbol>
+
+    <symbol id="i-refresh" viewBox="0 0 24 24">
+      <path d="M20 7V3m0 4h-4M4 17v4m0-4h4M5.5 9A7 7 0 0 1 18.3 6M18.5 15A7 7 0 0 1 5.7 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="i-instagram" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="i-lock" viewBox="0 0 24 24">
+      <rect x="4" y="10" width="16" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    </symbol>
+
+    <symbol id="i-info" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 11v5M12 7h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="i-heart" viewBox="0 0 24 24">
+      <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 1 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    </symbol>
+
+    <symbol id="i-comment" viewBox="0 0 24 24">
+      <path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-4-.9L3 21l1.9-4.5a9 9 0 0 1-.9-4A8.5 8.5 0 0 1 12.5 4 8 8 0 0 1 21 11.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="i-share" viewBox="0 0 24 24">
+      <path d="m21 3-7.5 18-3.2-7.3L3 10.5 21 3Zm0 0L10.3 13.7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="i-more" viewBox="0 0 24 24">
+      <circle cx="5" cy="12" r="1.5" fill="currentColor"/>
+      <circle cx="12" cy="12" r="1.5" fill="currentColor"/>
+      <circle cx="19" cy="12" r="1.5" fill="currentColor"/>
+    </symbol>
+  </svg>
+
+  <!-- TELA DE ACESSO -->
+  <div
+    class="login-gate"
+    id="loginGate"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="loginTitle"
+  >
+    <div class="login-card">
+
+      <div class="login-top">
+        <span class="pill pill-red">
+          <svg class="icon"><use href="#i-lock"></use></svg>
+          Área do Aluno
+        </span>
+        <span class="micro-text">LEARNING SYSTEM</span>
+      </div>
+
+      <div class="login-brand">
+        <span class="brand-mark">
+          <svg><use href="#i-brand"></use></svg>
+        </span>
+        <span>
+          Landing <strong>Branding</strong><b>.</b>
+        </span>
+      </div>
+
+      <span class="eyebrow-label">ACADEMIA DE CONTEÚDO</span>
+
+      <h1 id="loginTitle">
+        Aprenda a criar conteúdo com direção<span class="red">.</span>
+      </h1>
+
+      <p class="login-description">
+        Uma trilha prática de decisões visuais, algoritmos e análise de performance.
+      </p>
+
+      <form id="loginForm" novalidate>
+        <div class="field">
+          <label for="loginName">Nome do aluno</label>
+          <input
+            id="loginName"
+            type="text"
+            maxlength="18"
+            autocomplete="nickname"
+            placeholder="Como deseja ser chamado?"
+            required
+          >
+        </div>
+
+        <div class="field">
+          <label for="loginPassword">Senha de acesso</label>
+          <div class="password-wrap">
+            <input
+              id="loginPassword"
+              type="password"
+              autocomplete="current-password"
+              placeholder="Informe sua senha"
+              required
+            >
+            <button
+              type="button"
+              class="password-toggle"
+              id="passwordToggle"
+              aria-label="Mostrar senha"
+              aria-pressed="false"
+            >
+              <svg class="icon"><use href="#i-eye"></use></svg>
+            </button>
+          </div>
+        </div>
+
+        <p
+          class="form-error"
+          id="loginError"
+          role="alert"
+          hidden
+        ></p>
+
+        <button type="submit" class="btn btn-primary btn-full">
+          Acessar academia
+          <svg class="icon"><use href="#i-arrow"></use></svg>
+        </button>
+      </form>
+
+      <span class="login-footnote">
+        Seu progresso será salvo neste navegador.
+      </span>
+
+    </div>
+  </div>
+
+  <!-- APLICACAO -->
+  <div class="app-root" id="appRoot" inert>
+
+    <div
+      class="scroll-progress"
+      id="scrollProgress"
+      aria-hidden="true"
+    ></div>
+
+    <a href="#main" class="skip-link">Ir para o conteúdo</a>
+
+    <!-- HEADER SUPERIOR -->
+    <header class="site-header" id="siteHeader">
+      <div class="header-shell">
+
+        <a
+          class="brand"
+          href="#inicio"
+          aria-label="Landing Branding. Ir ao início"
+        >
+          <span class="brand-mark">
+            <svg><use href="#i-brand"></use></svg>
+          </span>
+
+          <span class="brand-name">
+            Landing <strong>Branding</strong><b>.</b>
+          </span>
+        </a>
+
+        <nav class="header-nav" aria-label="Módulos">
+          <a class="header-link" href="#duelo">Duelo Visual</a>
+          <a class="header-link" href="#algoritmos">Algoritmos</a>
+          <a class="header-link" href="#diagnostico">Diagnóstico</a>
+          <a class="header-link" href="#simulado">Simulado</a>
+          <a class="header-link" href="#fixacao">Fixação</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="account-chip">
+            <span class="online-dot"></span>
+            <span class="account-name" id="headerName"></span>
+
+            <button
+              type="button"
+              id="logoutBtn"
+              class="logout-btn"
+              aria-label="Sair da academia"
+              title="Sair"
+            >
+              <svg class="icon"><use href="#i-logout"></use></svg>
+            </button>
+          </div>
+
+          <button
+            type="button"
+            id="themeToggle"
+            class="icon-btn theme-toggle"
+            aria-label="Ativar tema claro"
+            aria-pressed="false"
+            title="Alternar tema"
+          >
+            <svg class="icon theme-sun"><use href="#i-sun"></use></svg>
+            <svg class="icon theme-moon"><use href="#i-moon"></use></svg>
+          </button>
+        </div>
+
+      </div>
+    </header>
+
+    <main id="main">
+
+      <!-- HERO -->
+      <section class="section hero-section" id="inicio">
+        <div class="container">
+
+          <div class="hero-grid">
+
+            <div class="hero-copy">
+              <div class="hero-greeting reveal">
+                <span class="greeting-dot"></span>
+
+                <span>
+                  Olá,
+                  <strong class="student-name" id="heroName"></strong>
+                </span>
+
+                <span class="greeting-separator"></span>
+                <span class="greeting-caption">ÁREA DO ALUNO</span>
+              </div>
+
+              <span class="eyebrow-label reveal">
+                LANDING BRANDING / CONTENT ACADEMY
+              </span>
+
+              <h1 class="hero-title reveal">
+                Viralizar é <span class="red">Técnica.</span>
+                Reter é <span class="red">Método.</span>
+              </h1>
+
+              <p class="hero-lead reveal">
+                Pare de publicar no escuro.
+              </p>
+
+              <p class="hero-description reveal">
+                Aprenda por comparação visual, testes de decisão e diagnósticos reais. Descubra por que um conteúdo segura a atenção e outro é ignorado.
+              </p>
+
+              <div class="hero-actions reveal">
+                <a href="#duelo" class="btn btn-primary btn-large">
+                  Iniciar treinamento
+                  <svg class="icon"><use href="#i-arrow"></use></svg>
+                </a>
+
+                <a href="#simulado" class="btn btn-secondary btn-large">
+                  Testar conhecimento
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-media reveal">
+              <div class="hero-frame">
+                <div class="hero-fallback" aria-hidden="true">
+                  <span>LANDING BRANDING / ACADEMY</span>
+
+                  <strong>
+                    CREATE.<br>
+                    TEST.<br>
+                    <em>LEARN.</em>
+                  </strong>
+
+                  <small>CREATIVE PERFORMANCE SYSTEM</small>
+                </div>
+
+                <img
+                  src="hero.png"
+                  alt="Landing Branding Academia de Conteúdo"
+                  class="hero-img"
+                  width="1600"
+                  height="900"
+                  fetchpriority="high"
+                  decoding="async"
+                >
+              </div>
+
+              <div class="hero-caption">
+                <svg class="icon"><use href="#i-cap"></use></svg>
+                <span>Treinamento por aplicação prática</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- PAINEL DE APRENDIZADO -->
+          <div class="learning-dashboard reveal">
+
+            <div class="dashboard-head">
+              <div>
+                <span class="eyebrow-label">
+                  SEU PAINEL DE APRENDIZADO
+                </span>
+
+                <h2>
+                  Seu desempenho<span class="red">.</span>
+                </h2>
+              </div>
+
+              <span class="dash-status">TRILHA ATIVA</span>
+            </div>
+
+            <div class="stats-grid">
+
+              <div class="stat-card">
+                <span>PROGRESSO DA TRILHA</span>
+                <strong id="progressValue">0%</strong>
+
+                <div
+                  class="track"
+                  id="learningProgress"
+                  role="progressbar"
+                  aria-label="Progresso da trilha"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                >
+                  <span
+                    class="track-fill"
+                    id="progressFill"
+                  ></span>
+                </div>
+              </div>
+
+              <div class="stat-card">
+                <span>XP ACUMULADO</span>
+                <strong id="xpValue">
+                  0 <small>XP</small>
+                </strong>
+                <p>Experiência conquistada</p>
+              </div>
+
+              <div class="stat-card">
+                <span>QUESTÕES ACERTADAS</span>
+                <strong id="correctValue">
+                  0<small>/6</small>
+                </strong>
+                <p>Melhor resultado no simulado</p>
+              </div>
+
+            </div>
+
+            <div class="dashboard-foot">
+              <span id="progressDetail">
+                0 de 27 atividades registradas
+              </span>
+              <span>APRENDA / APLIQUE / REPITA</span>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- MODULO 01 -->
+      <section class="section section-alt" id="duelo">
+        <div class="container">
+
+          <div class="section-heading reveal">
+            <span class="eyebrow-label">
+              MÓDULO 01 / 06 LIÇÕES
+            </span>
+
+            <div class="heading-grid">
+              <h2>
+                Duelo Visual.<br>
+                <span class="red">Viral vs Flopado.</span>
+              </h2>
+
+              <p>
+                Compare decisões de design, narrativa e distribuição. Mude o cenário e observe o resultado antes de registrar o aprendizado.
+              </p>
+            </div>
+          </div>
+
+          <div class="module-count reveal">
+            <span>LIÇÕES CONCLUÍDAS</span>
+            <strong id="lessonCount">0/6</strong>
+          </div>
+
+          <div class="lessons-grid">
+
+            <!-- LICAO 01 -->
+            <article class="lesson-card reveal" id="lesson-format">
+
+              <div class="lesson-top">
+                <span>LIÇÃO 01 / FORMATO</span>
+                <span class="lesson-done" data-lesson-status="format">
+                  NÃO CONCLUÍDA
+                </span>
+              </div>
+
+              <h3>Quadrado vs Vertical 3:4</h3>
+
+              <p class="lesson-intro">
+                O formato vertical ocupa mais altura no feed. Compare a área visível antes de definir seu próximo carrossel.
+              </p>
+
+              <div
+                class="toggle-row"
+                role="group"
+                aria-label="Proporção da publicação"
+              >
+                <button
+                  type="button"
+                  class="choice-btn is-active"
+                  data-format="square"
+                  aria-pressed="true"
+                >
+                  <svg class="icon"><use href="#i-x"></use></svg>
+                  Quadrado 1:1
+                </button>
+
+                <button
+                  type="button"
+                  class="choice-btn"
+                  data-format="portrait"
+                  aria-pressed="false"
+                >
+                  <svg class="icon"><use href="#i-check"></use></svg>
+                  Vertical 3:4
+                </button>
+              </div>
+
+              <div class="feed-demo">
+
+                <div class="phone">
+                  <div class="phone-head">
+                    <span class="phone-time">9:41</span>
+
+                    <span class="phone-signal" aria-hidden="true">
+                      <i></i><i></i><i></i>
+                    </span>
+                  </div>
+
+                  <div class="feed-screen">
+                    <div class="feed-user">
+                      <span class="avatar-shape"></span>
+                      <span>marca.exemplo</span>
+                      <svg class="icon"><use href="#i-more"></use></svg>
+                    </div>
+
+                    <div class="feed-post square" id="feedPost">
+                      <span>LANDING BRANDING</span>
+
+                      <strong>
+                        Seu conteúdo<br>
+                        tem espaço?
+                      </strong>
+
+                      <small id="feedRatio">
+                        1:1 / 1080 × 1080
+                      </small>
+                    </div>
+
+                    <div class="feed-actions" aria-hidden="true">
+                      <svg class="icon"><use href="#i-heart"></use></svg>
+                      <svg class="icon"><use href="#i-comment"></use></svg>
+                      <svg class="icon"><use href="#i-share"></use></svg>
+                    </div>
+
+                    <div class="feed-next">
+                      <span class="avatar-shape"></span>
+                      <span>próxima.publicação</span>
+                    </div>
+
+                    <div class="next-preview">
+                      OUTRO CONTEÚDO
+                    </div>
+                  </div>
+
+                  <div class="phone-home"></div>
+                </div>
+
+                <div class="demo-summary">
+                  <span class="contrast-label is-bad" id="formatStatus">
+                    <svg class="icon"><use href="#i-x"></use></svg>
+                    MENOS ÁREA VISUAL
+                  </span>
+
+                  <h4 id="formatTitle">
+                    O post termina mais cedo.
+                  </h4>
+
+                  <p id="formatDescription">
+                    A proporção 1:1 deixa mais conteúdo seguinte visível no mesmo espaço do feed.
+                  </p>
+
+                  <span class="demo-hint">
+                    SIMULADOR ILUSTRATIVO DE ALTURA
+                  </span>
+                </div>
+
+              </div>
+
+              <div class="lesson-rule">
+                <strong>Regra aplicada</strong>
+
+                <p>
+                  Use 3:4 quando fizer sentido para uma publicação de imagem vertical. O maior espaço visual não substitui gancho, clareza ou qualidade.
+                </p>
+              </div>
+
+              <button
+                type="button"
+                class="complete-btn"
+                data-complete="format"
+              >
+                <svg class="icon"><use href="#i-check"></use></svg>
+                <span>Entendi essa regra</span>
+              </button>
+
+            </article>
+
+            <!-- LICAO 02 -->
+            <article class="lesson-card reveal" id="lesson-aida">
+
+              <div class="lesson-top">
+                <span>LIÇÃO 02 / NARRATIVA</span>
+                <span class="lesson-done" data-lesson-status="aida">
+                  NÃO CONCLUÍDA
+                </span>
+              </div>
+
+              <h3>História Solta vs Método AIDA</h3>
+
+              <p class="lesson-intro">
+                Um carrossel precisa conduzir a leitura. Experimente a função de cada slide em vez de publicar ideias desconectadas.
+              </p>
+
+              <div
+                class="toggle-row"
+                role="group"
+                aria-label="Escolher estrutura narrativa"
+              >
+                <button
+                  type="button"
+                  class="choice-btn is-active"
+                  data-aida-mode="loose"
+                  aria-pressed="true"
+                >
+                  <svg class="icon"><use href="#i-x"></use></svg>
+                  Sem sequência
+                </button>
+
+                <button
+                  type="button"
+                  class="choice-btn"
+                  data-aida-mode="aida"
+                  aria-pressed="false"
+                >
+                  <svg class="icon"><use href="#i-check"></use></svg>
+                  AIDA
+                </button>
+              </div>
+
+              <div
+                class="aida-steps"
+                id="aidaSteps"
+                role="group"
+                aria-label="Etapas AIDA"
+              >
+                <button
+                  type="button"
+                  data-aida-step="0"
+                  class="is-active"
+                  aria-pressed="true"
+                  aria-label="Atenção"
+                >A</button>
+
+                <button
+                  type="button"
+                  data-aida-step="1"
+                  aria-pressed="false"
+                  aria-label="Interesse"
+                >I</button>
+
+                <button
+                  type="button"
+                  data-aida-step="2"
+                  aria-pressed="false"
+                  aria-label="Desejo"
+                >D</button>
+
+                <button
+                  type="button"
+                  data-aida-step="3"
+                  aria-pressed="false"
+                  aria-label="Ação"
+                >A</button>
+              </div>
+
+              <div class="aida-visual" id="aidaVisual">
+
+                <div class="aida-preview">
+                  <span id="aidaSlideNum">
+                    SLIDE SEM DIREÇÃO
+                  </span>
+
+                  <strong id="aidaPreviewTitle">
+                    Conheça nossa marca.
+                  </strong>
+
+                  <small id="aidaPreviewSubtitle">
+                    Uma informação sem uma próxima etapa.
+                  </small>
+                </div>
+
+                <div class="aida-description">
+                  <span class="contrast-label is-bad" id="aidaStatus">
+                    <svg class="icon"><use href="#i-x"></use></svg>
+                    NARRATIVA SOLTA
+                  </span>
+
+                  <h4 id="aidaStepTitle">
+                    Sem progressão lógica
+                  </h4>
+
+                  <p id="aidaStepText">
+                    O leitor não recebe uma razão clara para passar ao próximo slide.
+                  </p>
+                </div>
+
+              </div>
+
+              <div class="lesson-rule">
+                <strong>Regra aplicada</strong>
+
+                <p>
+                  Atenção atrai. Interesse sustenta. Desejo mostra valor. Ação indica o próximo passo. AIDA é uma estrutura útil e não uma exigência de algoritmo.
+                </p>
+              </div>
+
+              <button
+                type="button"
+                class="complete-btn"
+                data-complete="aida"
+              >
+                <svg class="icon"><use href="#i-check"></use></svg>
+                <span>Entendi essa regra</span>
+              </button>
+
+            </article>
+
+            <!-- LICAO 03 -->
+            <article class="lesson-card reveal" id="lesson-scan">
+
+              <div class="lesson-top">
+                <span>LIÇÃO 03 / LEITURA</span>
+                <span class="lesson-done" data-lesson-status="scan">
+                  NÃO CONCLUÍDA
+                </span>
+              </div>
+
+              <h3>Centralizado vs Leitura em Z</h3>
+
+              <p class="lesson-intro">
+                Organize hierarquia e pontos de atenção. Veja como uma composição pode sugerir um percurso de leitura mais rápido.
+              </p>
+
+              <div
+                class="toggle-row"
+                role="group"
+                aria-label="Comparar composição"
+              >
+                <button
+                  type="button"
+                  class="choice-btn is-active"
+                  data-scan="center"
+                  aria-pressed="true"
+                >
+                  <svg class="icon"><use href="#i-x"></use></svg>
+                  Centralizado
+                </button>
+
+                <button
+                  type="button"
+                  class="choice-btn"
+                  data-scan="z"
+                  aria-pressed="false"
+                >
+                  <svg class="icon"><use href="#i-check"></use></svg>
+                  Padrão em Z
+                </button>
+              </div>
+
+              <div class="scan-demo">
+                <div class="scan-board" id="scanBoard">
+
+                  <svg
+                    class="scan-path"
+                    viewBox="0 0 100 100"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M 9 13 L 91 13 L 9 87 L 91 87"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.4"
+                      stroke-dasharray="2 2"
+                      vector-effect="non-scaling-stroke"
+                    />
+                  </svg>
+
+                  <span class="scan-point p1">1</span>
+                  <span class="scan-point p2">2</span>
+                  <span class="scan-point p3">3</span>
+                  <span class="scan-point p4">4</span>
+
+                  <span class="scan-element scan-head">GANCHO</span>
+                  <span class="scan-element scan-proof">PROVA</span>
+                  <span class="scan-element scan-benefit">BENEFÍCIO</span>
+                  <span class="scan-element scan-action">PRÓXIMO PASSO</span>
+
+                </div>
+
+                <div class="scan-caption">
+                  <span class="contrast-label is-bad" id="scanStatus">
+                    <svg class="icon"><use href="#i-x"></use></svg>
+                    HIERARQUIA FRACA
+                  </span>
+
+                  <p id="scanDescription">
+                    Tudo disputa a mesma posição. O conteúdo não indica uma sequência de leitura.
+                  </p>
+                </div>
+              </div>
+
+              <div class="lesson-rule">
+                <strong>Regra aplicada</strong>
+
+                <p>
+                  Centralizar pode funcionar muito bem em uma capa curta. Em conteúdos com várias informações, experimente hierarquia visual e um percurso de escaneamento. O padrão em Z é uma ferramenta de composição e não uma regra universal.
+                </p>
+              </div>
+
+              <button
+                type="button"
+                class="complete-btn"
+                data-complete="scan"
+              >
+                <svg class="icon"><use href="#i-check"></use></svg>
+                <span>Entendi essa regra</span>
+              </button>
+
+            </article>
+
+            <!-- LICAO 04 -->
+            <article class="lesson-card reveal" id="lesson-data">
+
+              <div class="lesson-top">
+                <span>LIÇÃO 04 / DADOS</span>
+                <span class="lesson-done" data-lesson-status="data">
+                  NÃO CONCLUÍDA
+                </span>
+              </div>
+
+              <h3>Achismo vs Insights Reais</h3>
+
+              <p class="lesson-intro">
+                Sem medir, você não sabe se o problema está no alcance, na atenção ou na ação que o público toma depois.
+              </p>
+
+              <div
+                class="toggle-row"
+                role="group"
+                aria-label="Comparar avaliação"
+              >
+                <button
+                  type="button"
+                  class="choice-btn is-active"
+                  data-data-mode="guess"
+                  aria-pressed="true"
+                >
+                  <svg class="icon"><use href="#i-x"></use></svg>
+                  Achismo
+                </button>
+
+                <button
+                  type="button"
+                  class="choice-btn"
+                  data-data-mode="insights"
+                  aria-pressed="false"
+                >
+                  <svg class="icon"><use href="#i-check"></use></svg>
+                  Insights
+                </button>
+              </div>
+
+              <div class="insights-preview" id="insightsPreview">
+
+                <div class="insights-top">
+                  <span id="insightsLabel">
+                    AVALIAÇÃO SEM MÉTRICAS
+                  </span>
+
+                  <svg class="icon"><use href="#i-chart"></use></svg>
+                </div>
+
+                <div class="insights-bars" aria-hidden="true">
+                  <div style="--bar:36%"><span></span></div>
+                  <div style="--bar:64%"><span></span></div>
+                  <div style="--bar:84%"><span></span></div>
+                  <div style="--bar:47%"><span></span></div>
+                  <div style="--bar:72%"><span></span></div>
+                </div>
+
+                <p id="insightsDescription">
+                  Parece que esse conteúdo funcionou porque recebeu curtidas.
+                </p>
+
+                <small>
+                  GRÁFICO MERAMENTE ILUSTRATIVO
+                </small>
+              </div>
+
+              <button
+                type="button"
+                class="reveal-tip-btn"
+                id="insightsTipBtn"
+                aria-expanded="false"
+                aria-controls="insightsTip"
+              >
+                <span id="insightsTipLabel">
+                  Revelar caminho dos dados
+                </span>
+
+                <svg class="icon"><use href="#i-arrow"></use></svg>
+              </button>
+
+              <div class="tip-box" id="insightsTip" hidden>
+                <strong>Onde consultar</strong>
+
+                <p>
+                  No Instagram, acesse o Painel profissional e depois Insights para observar alcance, interações, compartilhamentos, salvamentos e audiência disponíveis.
+                </p>
+
+                <p>
+                  Para análise recorrente, consulte a Meta Business Suite e verifique as opções de exportação de dados disponíveis para sua conta.
+                </p>
+              </div>
+
+              <div class="lesson-rule">
+                <strong>Regra aplicada</strong>
+
+                <p>
+                  Compare publicações com objetivo semelhante e acompanhe tendências ao longo do tempo. Um número isolado não explica uma causa.
+                </p>
+              </div>
+
+              <button
+                type="button"
+                class="complete-btn"
+                data-complete="data"
+              >
+                <svg class="icon"><use href="#i-check"></use></svg>
+                <span>Entendi essa regra</span>
+              </button>
+
+            </article>
+
+            <!-- LICAO 05 -->
+            <article class="lesson-card reveal" id="lesson-intent">
+
+              <div class="lesson-top">
+                <span>LIÇÃO 05 / INTENÇÃO</span>
+                <span class="lesson-done" data-lesson-status="intent">
+                  NÃO CONCLUÍDA
+                </span>
+              </div>
+
+              <h3>Dar View vs Gerar Demanda</h3>
+
+              <p class="lesson-intro">
+                Visualizações representam atenção. Comentários e contatos podem revelar intenção de compra quando são analisados com contexto.
+              </p>
+
+              <div
+                class="toggle-row"
+                role="group"
+                aria-label="Comparar comentários"
+              >
+                <button
+                  type="button"
+                  class="choice-btn is-active"
+                  data-intent="vanity"
+                  aria-pressed="true"
+                >
+                  <svg class="icon"><use href="#i-x"></use></svg>
+                  Vaidade
+                </button>
+
+                <button
+                  type="button"
+                  class="choice-btn"
+                  data-intent="purchase"
+                  aria-pressed="false"
+                >
+                  <svg class="icon"><use href="#i-check"></use></svg>
+                  Intenção de compra
+                </button>
+              </div>
+
+              <div class="comment-demo">
+                <span class="comment-header">
+                  COMENTÁRIO EXEMPLIFICATIVO
+                </span>
+
+                <div class="comment-body">
+                  <span class="comment-avatar">C</span>
+
+                  <div>
+                    <strong>cliente.exemplo</strong>
+
+                    <p id="commentText">
+                      Ficou lindo. Parabéns pelo vídeo!
+                    </p>
+
+                    <small>Responder e curtir</small>
+                  </div>
+                </div>
+
+                <div class="comment-result">
+                  <span class="contrast-label is-bad" id="commentStatus">
+                    <svg class="icon"><use href="#i-x"></use></svg>
+                    ENGAJAMENTO SEM INTENÇÃO CLARA
+                  </span>
+
+                  <p id="commentAnalysis">
+                    Um elogio sinaliza percepção positiva, mas sozinho não demonstra intenção comercial.
+                  </p>
+                </div>
+              </div>
+
+              <div class="lesson-rule">
+                <strong>Regra aplicada</strong>
+
+                <p>
+                  Não despreze alcance ou comentários positivos. Use métricas de distribuição para entender atenção e registre leads qualificados para avaliar demanda comercial.
+                </p>
+              </div>
+
+              <button
+                type="button"
+                class="complete-btn"
+                data-complete="intent"
+              >
+                <svg class="icon"><use href="#i-check"></use></svg>
+                <span>Entendi essa regra</span>
+              </button>
+
+            </article>
+
+            <!-- LICAO 06 -->
+            <article class="lesson-card reveal" id="lesson-brand">
+
+              <div class="lesson-top">
+                <span>LIÇÃO 06 / IDENTIDADE</span>
+                <span class="lesson-done" data-lesson-status="brand">
+                  NÃO CONCLUÍDA
+                </span>
+              </div>
+
+              <h3>Template Genérico vs Marca Própria</h3>
+
+              <p class="lesson-intro">
+                Trocar apenas cores de um template não constrói reconhecimento. Compare a consistência de uma direção visual autoral.
+              </p>
+
+              <div
+                class="toggle-row"
+                role="group"
+                aria-label="Comparar direção visual"
+              >
+                <button
+                  type="button"
+                  class="choice-btn is-active"
+                  data-brand="generic"
+                  aria-pressed="true"
+                >
+                  <svg class="icon"><use href="#i-x"></use></svg>
+                  Template genérico
+                </button>
+
+                <button
+                  type="button"
+                  class="choice-btn"
+                  data-brand="original"
+                  aria-pressed="false"
+                >
+                  <svg class="icon"><use href="#i-check"></use></svg>
+                  Marca própria
+                </button>
+              </div>
+
+              <div class="brand-compare" id="brandCompare">
+                <div class="brand-mock">
+                  <div class="brand-mock-top">
+                    <span id="brandLabel">
+                      SOCIAL MEDIA POST
+                    </span>
+
+                    <svg class="icon brand-symbol">
+                      <use href="#i-brand"></use>
+                    </svg>
+                  </div>
+
+                  <strong id="brandHeadline">
+                    SUPER NOVIDADE!
+                  </strong>
+
+                  <p id="brandSubtitle">
+                    Confira nossas novidades e aproveite.
+                  </p>
+
+                  <span class="brand-mock-bottom" id="brandFooter">
+                    SUA MARCA AQUI
+                  </span>
+                </div>
+
+                <div class="brand-analysis">
+                  <span class="contrast-label is-bad" id="brandStatus">
+                    <svg class="icon"><use href="#i-x"></use></svg>
+                    BAIXA DISTINÇÃO VISUAL
+                  </span>
+
+                  <p id="brandAnalysis">
+                    Uma composição genérica, sem hierarquia própria ou linguagem reconhecível, pode se misturar às demais publicações.
+                  </p>
+                </div>
+              </div>
+
+              <div class="lesson-rule">
+                <strong>Regra aplicada</strong>
+
+                <p>
+                  Ferramentas como Canva podem fazer parte de uma boa produção. O diferencial é construir sistema de marca, hierarquia, tipografia e consistência, não simplesmente evitar templates.
+                </p>
+              </div>
+
+              <button
+                type="button"
+                class="complete-btn"
+                data-complete="brand"
+              >
+                <svg class="icon"><use href="#i-check"></use></svg>
+                <span>Entendi essa regra</span>
+              </button>
+
+            </article>
+
+          </div>
+
+          <!-- CHECKPOINT INTERATIVO -->
+          <div class="checkpoint reveal" id="checkpoint">
+
+            <div class="checkpoint-heading">
+              <span class="eyebrow-label">
+                CHECKPOINT / PAUSA ESTRATÉGICA
+              </span>
+
+              <h3>
+                Qual é o maior travamento do seu perfil hoje?
+              </h3>
+
+              <p>
+                Selecione uma situação e receba uma orientação imediata para aprofundar seu estudo.
+              </p>
+            </div>
+
+            <div class="checkpoint-options">
+              <button type="button" data-symptom="views">
+                Poucas views nos 3 primeiros segundos
+              </button>
+
+              <button type="button" data-symptom="sales">
+                Views altas mas pouca mensagem
+              </button>
+
+              <button type="button" data-symptom="visual">
+                Visual amador igual ao concorrente
+              </button>
+
+              <button type="button" data-symptom="ideas">
+                Sem ideia do que postar
+              </button>
+            </div>
+
+            <div
+              class="checkpoint-answer"
+              id="checkpointAnswer"
+              hidden
+              aria-live="polite"
+            >
+              <span class="eyebrow-label">
+                ORIENTAÇÃO PARA SEU CENÁRIO
+              </span>
+
+              <h4 id="checkpointTitle"></h4>
+              <p id="checkpointText"></p>
+
+              <a
+                class="btn btn-primary"
+                id="checkpointLink"
+                href="#diagnostico"
+              >
+                Ir para a atividade
+                <svg class="icon"><use href="#i-arrow"></use></svg>
+              </a>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- MODULO 02 -->
+      <section class="section" id="algoritmos">
+        <div class="container">
+
+          <div class="section-heading reveal">
+            <span class="eyebrow-label">
+              MÓDULO 02 / ALGORITMOS
+            </span>
+
+            <div class="heading-grid">
+              <h2>
+                Cada rede tem
+                <span class="red">seu próprio jogo.</span>
+              </h2>
+
+              <p>
+                Estude sinais relevantes de distribuição e aplique os conceitos em microquizzes. Nenhum sinal isolado garante viralização.
+              </p>
+            </div>
+          </div>
+
+          <div class="platform-shell reveal">
+
+            <div
+              class="tab-list"
+              role="tablist"
+              aria-label="Escolher rede social"
+            >
+              <button
+                type="button"
+                class="tab-btn is-active"
+                role="tab"
+                id="tab-instagram"
+                data-platform="instagram"
+                aria-controls="platformPanel"
+                aria-selected="true"
+                tabindex="0"
+              >Instagram</button>
+
+              <button
+                type="button"
+                class="tab-btn"
+                role="tab"
+                id="tab-tiktok"
+                data-platform="tiktok"
+                aria-controls="platformPanel"
+                aria-selected="false"
+                tabindex="-1"
+              >TikTok</button>
+
+              <button
+                type="button"
+                class="tab-btn"
+                role="tab"
+                id="tab-youtube"
+                data-platform="youtube"
+                aria-controls="platformPanel"
+                aria-selected="false"
+                tabindex="-1"
+              >YouTube Shorts</button>
+
+              <button
+                type="button"
+                class="tab-btn"
+                role="tab"
+                id="tab-professional"
+                data-platform="professional"
+                aria-controls="platformPanel"
+                aria-selected="false"
+                tabindex="-1"
+              >LinkedIn / Threads</button>
+            </div>
+
+            <div
+              class="platform-panel"
+              id="platformPanel"
+              role="tabpanel"
+              aria-labelledby="tab-instagram"
+            >
+
+              <div class="platform-heading">
+                <span class="eyebrow-label" id="platformKicker">
+                  PLATAFORMA / 01
+                </span>
+
+                <h3 id="platformTitle">Instagram</h3>
+                <p id="platformIntro"></p>
+              </div>
+
+              <div class="platform-grid" id="platformInsights"></div>
+
+              <div class="micro-quiz">
+                <div class="micro-heading">
+                  <span class="eyebrow-label">
+                    MICROQUIZ / APLICAÇÃO RÁPIDA
+                  </span>
+
+                  <span class="xp-tag">
+                    +30 XP POR ACERTO
+                  </span>
+                </div>
+
+                <h4 id="microQuestion"></h4>
+
+                <div class="micro-options" id="microOptions"></div>
+
+                <div
+                  class="answer-feedback"
+                  id="microFeedback"
+                  role="status"
+                  hidden
+                ></div>
+              </div>
+
+            </div>
+          </div>
+
+          <p class="fine-note reveal">
+            Os sistemas de recomendação evoluem. Use estas referências para organizar hipóteses e consulte os painéis analíticos de cada plataforma para validar resultados.
+          </p>
+
+        </div>
+      </section>
+
+      <!-- MODULO 03 -->
+      <section class="section section-alt" id="diagnostico">
+        <div class="container">
+
+          <div class="section-heading reveal">
+            <span class="eyebrow-label">
+              MÓDULO 03 / INTERPRETAÇÃO
+            </span>
+
+            <div class="heading-grid">
+              <h2>
+                Por que meu post
+                <span class="red">flopou?</span>
+              </h2>
+
+              <p>
+                Escolha um sintoma. O diagnóstico mostrará causas plausíveis e uma ação para testar no próximo conteúdo.
+              </p>
+            </div>
+          </div>
+
+          <div class="diagnostic-layout">
+
+            <div class="diagnostic-options reveal">
+              <span class="eyebrow-label">
+                SELECIONE O SINTOMA
+              </span>
+
+              <button
+                type="button"
+                class="diagnostic-btn is-active"
+                data-diagnosis="skip"
+              >
+                <span>Vídeo pulado antes de 3 segundos</span>
+                <svg class="icon"><use href="#i-arrow"></use></svg>
+              </button>
+
+              <button
+                type="button"
+                class="diagnostic-btn"
+                data-diagnosis="shares"
+              >
+                <span>Muito compartilhamento e poucos seguidores</span>
+                <svg class="icon"><use href="#i-arrow"></use></svg>
+              </button>
+
+              <button
+                type="button"
+                class="diagnostic-btn"
+                data-diagnosis="conversion"
+              >
+                <span>Alcance alto e poucas conversões</span>
+                <svg class="icon"><use href="#i-arrow"></use></svg>
+              </button>
+
+              <button
+                type="button"
+                class="diagnostic-btn"
+                data-diagnosis="saves"
+              >
+                <span>Muitos salvamentos e poucas curtidas</span>
+                <svg class="icon"><use href="#i-arrow"></use></svg>
+              </button>
+            </div>
+
+            <div class="diagnosis-result reveal" id="diagnosisResult">
+              <span class="eyebrow-label">
+                HIPÓTESE DE DIAGNÓSTICO
+              </span>
+
+              <h3 id="diagnosisTitle"></h3>
+              <p id="diagnosisCause"></p>
+
+              <div class="action-box">
+                <span>AÇÃO CORRETIVA</span>
+                <p id="diagnosisAction"></p>
+              </div>
+
+              <div class="diagnosis-caution">
+                <svg class="icon"><use href="#i-info"></use></svg>
+                <span id="diagnosisCaution"></span>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="hooks-heading reveal">
+            <div>
+              <span class="eyebrow-label">
+                BIBLIOTECA PRÁTICA
+              </span>
+
+              <h3>
+                4 Ganchos Prontos<span class="red">.</span>
+              </h3>
+            </div>
+
+            <span class="micro-text">
+              COPIE E ADAPTE
+            </span>
+          </div>
+
+          <div class="hooks-grid">
+
+            <article class="hook-card reveal">
+              <span>01 / CONTRASTE</span>
+
+              <p class="hook-text">
+                Você não precisa postar mais. Precisa entender por que as pessoas ignoram seu conteúdo.
+              </p>
+
+              <button type="button" class="copy-btn">
+                <svg class="icon"><use href="#i-copy"></use></svg>
+                <span>Copiar</span>
+              </button>
+            </article>
+
+            <article class="hook-card reveal">
+              <span>02 / DIAGNÓSTICO</span>
+
+              <p class="hook-text">
+                Seu post teve visualizações mas não trouxe clientes? Analise estas três etapas.
+              </p>
+
+              <button type="button" class="copy-btn">
+                <svg class="icon"><use href="#i-copy"></use></svg>
+                <span>Copiar</span>
+              </button>
+            </article>
+
+            <article class="hook-card reveal">
+              <span>03 / CURIOSIDADE</span>
+
+              <p class="hook-text">
+                O problema da sua publicação pode não ser o design. Pode ser a ordem da mensagem.
+              </p>
+
+              <button type="button" class="copy-btn">
+                <svg class="icon"><use href="#i-copy"></use></svg>
+                <span>Copiar</span>
+              </button>
+            </article>
+
+            <article class="hook-card reveal">
+              <span>04 / APLICAÇÃO</span>
+
+              <p class="hook-text">
+                Antes de publicar seu próximo carrossel, faça este teste de clareza em quatro passos.
+              </p>
+
+              <button type="button" class="copy-btn">
+                <svg class="icon"><use href="#i-copy"></use></svg>
+                <span>Copiar</span>
+              </button>
+            </article>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- MODULO 04 -->
+      <section class="section" id="simulado">
+        <div class="container">
+
+          <div class="section-heading reveal">
+            <span class="eyebrow-label">
+              MÓDULO 04 / AVALIAÇÃO
+            </span>
+
+            <div class="heading-grid">
+              <h2>
+                Agora teste sua
+                <span class="red">capacidade de decisão.</span>
+              </h2>
+
+              <p>
+                Seis cenários reais de estratégia visual e performance. Uma questão por vez, com correção imediata e explicação prática.
+              </p>
+            </div>
+          </div>
+
+          <div class="quiz-shell reveal" id="quizShell">
+            <div class="quiz-header">
+              <span class="eyebrow-label">
+                SIMULADO PRÁTICO
+              </span>
+
+              <span class="quiz-position" id="quizPosition">
+                QUESTÃO 01 / 06
+              </span>
+            </div>
+
+            <div class="quiz-track">
+              <span class="quiz-fill" id="quizFill"></span>
+            </div>
+
+            <div
+              class="quiz-content"
+              id="quizContent"
+              aria-live="polite"
+            ></div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- MODULO 05 -->
+      <section class="section section-alt" id="fixacao">
+        <div class="container">
+
+          <div class="section-heading reveal">
+            <span class="eyebrow-label">
+              MÓDULO 05 / FIXAÇÃO
+            </span>
+
+            <div class="heading-grid">
+              <h2>
+                Fixe as regras.<br>
+                <span class="red">Execute melhor.</span>
+              </h2>
+
+              <p>
+                Revise os conceitos com cartões giratórios e finalize com um protocolo de qualidade antes de publicar.
+              </p>
+            </div>
+          </div>
+
+          <!-- FLASHCARDS -->
+          <div class="flash-shell reveal">
+            <div class="flash-top">
+              <span class="eyebrow-label">
+                DECK DE FIXAÇÃO / 6 CARTÕES
+              </span>
+
+              <span class="counter-tag" id="flashCount">
+                01 / 06
+              </span>
+            </div>
+
+            <button
+              type="button"
+              class="flashcard"
+              id="flashcard"
+              aria-label="Virar flashcard"
+              aria-pressed="false"
+            >
+              <span class="flash-inner" id="flashInner">
+
+                <span class="flash-face flash-front">
+                  <span class="flash-label">
+                    PERGUNTA
+                  </span>
+
+                  <strong id="flashQuestion"></strong>
+
+                  <small>
+                    CLIQUE PARA REVELAR A REGRA
+                  </small>
+                </span>
+
+                <span class="flash-face flash-back">
+                  <span class="flash-label">
+                    REGRA PRÁTICA
+                  </span>
+
+                  <strong id="flashAnswer"></strong>
+
+                  <small>
+                    REGRA APRENDIDA
+                  </small>
+                </span>
+
+              </span>
+            </button>
+
+            <div class="flash-actions">
+              <button
+                type="button"
+                class="btn btn-secondary"
+                id="flashPrev"
+              >
+                <svg class="icon"><use href="#i-left"></use></svg>
+                Anterior
+              </button>
+
+              <span id="flashVisited">
+                0/6 revisados
+              </span>
+
+              <button
+                type="button"
+                class="btn btn-primary"
+                id="flashNext"
+              >
+                Próximo
+                <svg class="icon"><use href="#i-arrow"></use></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- CHECKLIST -->
+          <div class="daily-shell reveal">
+
+            <div class="daily-top">
+              <div>
+                <span class="eyebrow-label">
+                  CHECKLIST OPERACIONAL
+                </span>
+
+                <h3>
+                  Antes de apertar publicar<span class="red">.</span>
+                </h3>
+
+                <p>
+                  Cinco verificações de qualidade para o seu próximo conteúdo.
+                </p>
+              </div>
+
+              <span class="counter-tag" id="dailyCount">
+                0/5
+              </span>
+            </div>
+
+            <div class="checklist" id="dailyChecklist"></div>
+
+            <div class="daily-bottom">
+              <span>
+                Marcações armazenadas neste navegador
+              </span>
+
+              <button
+                type="button"
+                class="btn btn-secondary"
+                id="dailyReset"
+              >
+                <svg class="icon"><use href="#i-refresh"></use></svg>
+                Resetar checklist diário
+              </button>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- PAINEL DE RESULTADO -->
+      <section class="section result-section" id="resultado">
+        <div class="container">
+
+          <div class="completion-panel reveal">
+            <span class="eyebrow-label">
+              LANDING BRANDING / ACADEMIA
+            </span>
+
+            <h2>
+              Seu conhecimento é
+              <span class="red">seu diferencial.</span>
+            </h2>
+
+            <p>
+              O treinamento entrega critérios para avaliar decisões de conteúdo. Continue testando hipóteses e medindo seus resultados.
+            </p>
+
+            <div class="student-summary">
+              <span>RESUMO DO DESEMPENHO</span>
+
+              <strong
+                class="student-name"
+                id="summaryName"
+              ></strong>
+            </div>
+
+            <div class="summary-grid">
+              <div>
+                <span>REGRAS CONCLUÍDAS</span>
+                <strong id="summaryLessons">0/6</strong>
+              </div>
+
+              <div>
+                <span>MELHOR SIMULADO</span>
+                <strong id="summaryScore">0/6</strong>
+              </div>
+
+              <div>
+                <span>XP ACUMULADO</span>
+                <strong id="summaryXp">0</strong>
+              </div>
+
+              <div>
+                <span>TRILHA</span>
+                <strong id="summaryProgress">0%</strong>
+              </div>
+            </div>
+
+            <div class="completion-actions">
+              <a href="#inicio" class="btn btn-primary">
+                Voltar ao topo
+                <svg class="icon"><use href="#i-arrow"></use></svg>
+              </a>
+
+              <button
+                type="button"
+                class="btn btn-secondary"
+                id="resetProgress"
+              >
+                <svg class="icon"><use href="#i-refresh"></use></svg>
+                Resetar progresso
+              </button>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- RODAPE -->
+    <footer class="site-footer">
+      <div class="container footer-container">
+
+        <div class="footer-main">
+          <a
+            href="#inicio"
+            class="brand footer-brand"
+            aria-label="Landing Branding. Início"
+          >
+            <span class="brand-mark">
+              <svg><use href="#i-brand"></use></svg>
+            </span>
+
+            <span class="brand-name">
+              Landing <strong>Branding</strong><b>.</b>
+            </span>
+          </a>
+
+          <p>
+            Aprendizado aplicado a design, comunicação e performance digital.
+          </p>
+
+          <a
+            class="social-link"
+            href="https://www.instagram.com/landingbranding/?hl=en"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram oficial da Landing Branding"
+          >
+            <svg class="icon"><use href="#i-instagram"></use></svg>
+          </a>
+        </div>
+
+        <nav class="footer-legal" aria-label="Informações legais">
+          <button type="button" data-modal="termsModal">
+            Termos de Uso
+          </button>
+
+          <button type="button" data-modal="privacyModal">
+            Política de Privacidade
+          </button>
+        </nav>
+
+        <div class="footer-bottom">
+          <span>
+            © <span id="year">2026</span> Landing Branding.
+            Todos os direitos reservados.
+          </span>
+
+          <span>Academia de Conteúdo</span>
+        </div>
+
+      </div>
+    </footer>
+
+    <!-- NOVA TOOLBAR INFERIOR -->
+    <!-- SETE ITENS PARA SETE SECOES PRINCIPAIS -->
+
+    <nav
+      class="dock"
+      id="dock"
+      aria-label="Navegação rápida entre seções"
+    >
+      <div class="dock__track" id="dock-track">
+
+        <span
+          class="dock__indicator"
+          id="dock-indicator"
+          aria-hidden="true"
+        ></span>
+
+        <button
+          class="dock__item is-active"
+          type="button"
+          data-target="inicio"
+          aria-label="Início"
+          aria-current="page"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-home"></use>
+          </svg>
+          <span>Início</span>
+        </button>
+
+        <button
+          class="dock__item"
+          type="button"
+          data-target="duelo"
+          aria-label="Duelo Visual"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-compare"></use>
+          </svg>
+          <span>Duelo</span>
+        </button>
+
+        <button
+          class="dock__item"
+          type="button"
+          data-target="algoritmos"
+          aria-label="Algoritmos"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-radar"></use>
+          </svg>
+          <span>Redes</span>
+        </button>
+
+        <button
+          class="dock__item"
+          type="button"
+          data-target="diagnostico"
+          aria-label="Diagnóstico"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-chart"></use>
+          </svg>
+          <span>Dados</span>
+        </button>
+
+        <button
+          class="dock__item"
+          type="button"
+          data-target="simulado"
+          aria-label="Simulado"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-target"></use>
+          </svg>
+          <span>Quiz</span>
+        </button>
+
+        <button
+          class="dock__item"
+          type="button"
+          data-target="fixacao"
+          aria-label="Fixação"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-cards"></use>
+          </svg>
+          <span>Fixação</span>
+        </button>
+
+        <button
+          class="dock__item"
+          type="button"
+          data-target="resultado"
+          aria-label="Resultado"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-cap"></use>
+          </svg>
+          <span>Resumo</span>
+        </button>
+
+      </div>
+    </nav>
+
+    <!-- MODAL DE TERMOS -->
+    <dialog
+      class="legal-modal"
+      id="termsModal"
+      aria-labelledby="termsTitle"
+    >
+      <div class="modal-inner">
+
+        <div class="modal-top">
+          <span class="eyebrow-label">
+            LANDING BRANDING / LEGAL
+          </span>
+
+          <button
+            type="button"
+            class="modal-close"
+            data-close
+            aria-label="Fechar"
+          >
+            <svg class="icon"><use href="#i-x"></use></svg>
+          </button>
+        </div>
+
+        <h2 id="termsTitle">
+          Termos de Uso<span class="red">.</span>
+        </h2>
+
+        <div class="legal-copy">
+          <h3>1. Finalidade</h3>
+          <p>
+            A Academia de Conteúdo da Landing Branding oferece atividades educacionais sobre comunicação, design, análise e performance digital.
+          </p>
+
+          <h3>2. Acesso</h3>
+          <p>
+            Esta versão demonstrativa utiliza uma senha compartilhada e validação no navegador. Isso não constitui autenticação segura nem proteção técnica de conteúdo restrito.
+          </p>
+
+          <h3>3. Uso educacional</h3>
+          <p>
+            O conteúdo é apresentado para fins de estudo e aplicação prática. A reprodução comercial integral de materiais originais depende de autorização da Landing Branding.
+          </p>
+
+          <h3>4. Resultados</h3>
+          <p>
+            Os exercícios demonstram práticas e hipóteses de trabalho. Nenhuma atividade garante viralização, crescimento de audiência ou resultados comerciais.
+          </p>
+
+          <h3>5. Disponibilidade</h3>
+          <p>
+            O funcionamento da versão estática depende do navegador, das permissões locais e da disponibilidade dos recursos carregados pela página.
+          </p>
+
+          <h3>6. Atualização</h3>
+          <p>
+            Os conteúdos poderão ser revistos conforme as plataformas digitais alterem formatos, ferramentas e recursos de distribuição.
+          </p>
+        </div>
+
+        <button
+          type="button"
+          class="btn btn-secondary btn-full"
+          data-close
+        >
+          Entendi
+        </button>
+
+      </div>
+    </dialog>
+
+    <!-- MODAL DE PRIVACIDADE -->
+    <dialog
+      class="legal-modal"
+      id="privacyModal"
+      aria-labelledby="privacyTitle"
+    >
+      <div class="modal-inner">
+
+        <div class="modal-top">
+          <span class="eyebrow-label">
+            LANDING BRANDING / LEGAL
+          </span>
+
+          <button
+            type="button"
+            class="modal-close"
+            data-close
+            aria-label="Fechar"
+          >
+            <svg class="icon"><use href="#i-x"></use></svg>
+          </button>
+        </div>
+
+        <h2 id="privacyTitle">
+          Política de Privacidade<span class="red">.</span>
+        </h2>
+
+        <div class="legal-copy">
+          <h3>1. Informações locais</h3>
+          <p>
+            O nome informado, o acesso simulado, o tema visual e o progresso das atividades são armazenados no navegador por meio de localStorage.
+          </p>
+
+          <h3>2. Finalidade dos dados</h3>
+          <p>
+            As informações locais permitem apresentar o nome do aluno e recuperar o histórico de aprendizado no mesmo navegador.
+          </p>
+
+          <h3>3. Progresso individual</h3>
+          <p>
+            As atividades são associadas ao nome informado. Pessoas que utilizem o mesmo nome e navegador poderão acessar o mesmo progresso local.
+          </p>
+
+          <h3>4. Serviços externos</h3>
+          <p>
+            O carregamento de fontes pelo Google Fonts e a abertura de links externos estão sujeitos às práticas dos respectivos provedores.
+          </p>
+
+          <h3>5. Controle e exclusão</h3>
+          <p>
+            O aluno pode resetar o próprio progresso ou limpar os dados do site pelo navegador. A opção Sair remove a identificação e o estado de acesso ativos.
+          </p>
+
+          <h3>6. Limitações</h3>
+          <p>
+            Esta versão não implementa cadastro autenticado, sincronização em nuvem ou banco de dados. A política deverá ser adequada caso esses recursos sejam adicionados.
+          </p>
+        </div>
+
+        <button
+          type="button"
+          class="btn btn-secondary btn-full"
+          data-close
+        >
+          Entendi
+        </button>
+
+      </div>
+    </dialog>
+
+  </div>
+</body>
+</html>
